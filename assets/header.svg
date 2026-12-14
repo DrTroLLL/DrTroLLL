@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">DrTroLLL</title>
+  <title id="title">Just A TroLL</title>
   <desc id="desc">A dark, violet gradient banner with a playful Python code motif.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -22,8 +22,8 @@
   <rect x="64" y="60" width="14" height="14" rx="3" fill="#81d5ff"/>
   <rect x="86" y="60" width="14" height="14" rx="3" fill="#c49aff"/>
   <rect x="108" y="60" width="14" height="14" rx="3" fill="#6c618d"/>
-  <text x="64" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="59" font-weight="700" fill="#f7f4ff">DrTroLLL<tspan fill="url(#accent)">.</tspan></text>
-  <text x="67" y="203" font-family="DejaVu Sans Mono, monospace" font-size="19" fill="#beb5d8">Python, curiosity, and a little mischief.</text>
+  <text x="64" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="59" font-weight="700" fill="#f7f4ff">Just A TroLL<tspan fill="url(#accent)">.</tspan></text>
+  <text x="67" y="203" font-family="DejaVu Sans Mono, monospace" font-size="19" fill="#beb5d8">@DrTroLLL · Python, curiosity, and a little mischief.</text>
   <rect x="65" y="229" width="378" height="3" rx="2" fill="url(#accent)"/>
   <rect x="786" y="65" width="350" height="156" rx="16" fill="#0a0c1a" opacity=".58" stroke="#796ba0" stroke-opacity=".36"/>
   <g font-family="DejaVu Sans Mono, monospace" font-size="18">
