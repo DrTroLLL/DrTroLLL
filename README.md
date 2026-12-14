@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/header.svg" alt="DrTroLLL — Python, curiosity, and a little mischief" width="100%" />
+  <img src="assets/header.svg" alt="Just A TroLL — Python, curiosity, and a little mischief" width="100%" />
 
-  <h1>Hey, I'm DrTroLLL <span aria-hidden="true">👋</span></h1>
+  <h1>Hey, I'm Just A TroLL <span aria-hidden="true">👋</span></h1>
 
-  <p><strong>Python enthusiast · Curious by default · Just A TroLL</strong></p>
+  <p><strong>Python enthusiast · Curious by default · @DrTroLLL</strong></p>
 
   <p>
     I love the moment a small idea becomes something you can run.<br />
